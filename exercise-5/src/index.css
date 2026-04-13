@@ -1,0 +1,12 @@
+.card-list {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.card {
+  padding: 15px;
+  border: 1px solid #ccc;
+  text-align: center;
+  width: 150px;
+}
